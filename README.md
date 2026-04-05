@@ -149,14 +149,34 @@ npm run lint
 
 ## 🎯 MVP 기능 체크리스트
 
+### Phase 1: 기반 레이어
 - [x] 프로젝트 구조 설정
-- [ ] Notion API 연동
-- [ ] 글 목록 페이지
-- [ ] 글 상세 페이지
-- [ ] 카테고리 필터링
-- [ ] 검색 기능
-- [ ] 반응형 디자인
+- [x] PRD.md 작성
+- [ ] @notionhq/client 패키지 설치
+- [ ] .env.local 환경 변수 설정 (NOTION_API_KEY, NOTION_DATABASE_ID)
+- [ ] types/notion.ts 생성
+- [ ] lib/notion.ts 생성 (Notion API 클라이언트 + 5개 함수)
+- [ ] next.config.ts 수정 (이미지 도메인 추가)
+
+### Phase 2: 블로그 컴포넌트
+- [ ] components/blog/blog-card.tsx
+- [ ] components/blog/blog-list.tsx
+- [ ] components/blog/blog-header.tsx
+- [ ] components/blog/blog-content.tsx (Notion 블록 렌더러)
+- [ ] components/blog/blog-nav.tsx
+- [ ] components/blog/category-tabs.tsx
+- [ ] components/blog/search-box.tsx
+
+### Phase 3: 페이지 라우트
+- [ ] app/(marketing)/blog/page.tsx
+- [ ] app/(marketing)/blog/[slug]/page.tsx
+- [ ] app/(marketing)/blog/category/[category]/page.tsx
+- [ ] app/(marketing)/blog/tag/[tag]/page.tsx
+- [ ] app/(marketing)/blog/search/page.tsx
+
+### Phase 4: 배포
 - [ ] Vercel 배포
+- [ ] 도메인 연결
 
 ## 🔐 환경 변수
 
